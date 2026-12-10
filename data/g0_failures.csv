@@ -1,0 +1,2 @@
+protein_id,group,N,P,pos_rate,hit,random_hit,delta,precision,recall,enrichment,mean_ddG,best_ddG,zero_hit,below_random,rand_tail_p
+6OBK.pdb,G40,300,12,0.04,0,0.4,-0.4,0.0,0.0,0.0,-0.6361446555062578,-0.0193652422114753,True,True,1.0

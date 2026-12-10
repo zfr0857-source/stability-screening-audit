@@ -1,0 +1,8 @@
+group,label,delta,lo,hi,n
+label,Historical L0,3.141,2.361,3.907,30
+label,Published ddG_ML direction,2.684,1.881,3.482,30
+uncertainty,Independent half-width U0,2.813,2.078,3.537,30
+uncertainty,Fully correlated U2,2.610,1.940,3.308,30
+uncertainty,Conservative bound U3,2.377,1.712,3.097,30
+pool,G0-like,3.349,2.589,4.116,27
+pool,Full Dataset 3 subset,3.214,2.459,3.992,26

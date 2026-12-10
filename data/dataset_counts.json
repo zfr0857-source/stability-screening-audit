@@ -1,0 +1,17 @@
+{
+  "dataset3_full": {
+    "rows": 607839,
+    "unique_keys": 601691,
+    "domains": 412,
+    "wt_rows": 2022,
+    "single_keys": 389068,
+    "single_sites": 21660
+  },
+  "dataset3_single": {
+    "rows": 1836063,
+    "unique_keys": 271231,
+    "domains": 298,
+    "wt_rows": 0,
+    "standard_test_keys": 28172
+  }
+}
